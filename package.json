@@ -1,0 +1,15 @@
+{
+  "name": "chaiorcode-backend",
+  "version": "1.0.0",
+  "description": "basics of backend",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "aditya agarwal",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0"
+  }
+}
